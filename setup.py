@@ -17,7 +17,7 @@ setup(
         'pydantic==2.9.2',
         'pydub',
         'python-dotenv',
-        'torch==2.7',
+        'torch==2.8.0',
         'torchaudio==2.7',
         'uvicorn',
         'cutlet',
